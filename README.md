@@ -133,14 +133,14 @@ Runtime files created next to the executable: `factory_log.txt`, `factory_report
 
 | Part | Files | Developer |
 |------|-------|-----------|
-| 1 – Core & helpers | `part1_core.h` | Ruhi ([@ruhi-std1305](https://github.com/ruhi-std1305)) |
-| 2 – Simulation logic | `part2_logic.h` | Ruhi ([@ruhi-std1305](https://github.com/ruhi-std1305)) |
-| 3 – Scene rendering | `part3_render.h` | **Sumaia Tarannoom Mahi** |
-| 4 – Dashboard, UI & main | `part4_ui_main.h`, `main.cpp` | **Sumaia Tarannoom Mahi** |
+| 1 – Core & helpers | `part1_core.h` | **Suraia Tabassoom Ruhi** ([@ruhi-std1305](https://github.com/ruhi-std1305)) |
+| 2 – Simulation logic | `part2_logic.h` | **Suraia Tabassoom Ruhi** ([@ruhi-std1305](https://github.com/ruhi-std1305)) |
+| 3 – Scene rendering | `part3_render.h` | **Sumaia Tarannoom Mahi** ([@mahi-std2003](https://github.com/mahi-std2003))  |
+| 4 – Dashboard, UI & main | `part4_ui_main.h`, `main.cpp` | **Sumaia Tarannoom Mahi** ([@mahi-std2003](https://github.com/mahi-std2003)) |
 
 ---
 
 ## 📌 Notes
 
-- Developed as an academic project at **IIUC**.
+- Developed as an academic project for Computer Graphics(CSE-4742) at **International Islamic University Chittagong**.
 - All simulated events (collisions, alarms, overheats, jams, fires) are written to the log file with timestamps, so a run can be reviewed afterwards.
